@@ -1,0 +1,11 @@
+{
+  "name": "Masra Hospital Limited",
+  "description": "Enterprise-level Hospital Management System for MASRA HOSPITAL LIMITED with Advanced Dashboards, Secure Auth, Digital Prescriptions, Reports and AI Symptom Checker.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
